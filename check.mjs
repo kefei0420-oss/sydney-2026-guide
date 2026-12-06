@@ -16,19 +16,29 @@ assert.equal(data.reservations.find(r => r.id === 5).reservation_time, '2026-12-
 assert.equal(data.packing.length, 10);
 assert.ok(!data.packing.some(p => /歌剧院|南线小团/.test(p.name)));
 assert.ok(!JSON.stringify(data).includes('核验'));
-assert.equal(data.places.length, 36);
+assert.equal(data.places.length, 35);
 assert.equal(data.trip.title, '悉尼六天五晚');
-assert.deepEqual(Object.values(data.assignments).map(stops => stops.length), [6,7,6,6,8,3]);
-assert.equal(data.assignments['2'][0].place.place_time, '11:00');
-assert.match(data.assignments['2'][0].place.notes, /11:00–12:00/);
-assert.match(data.assignments['2'][0].place.notes, /09:45/);
+assert.deepEqual(Object.values(data.assignments).map(stops => stops.length), [6,7,6,6,7,3]);
+assert.equal(data.assignments['2'].find(a => a.place.id === 8).place.place_time, '11:00');
+assert.match(data.assignments['2'].find(a => a.place.id === 8).place.notes, /11:00–12:00/);
+assert.match(data.assignments['2'].find(a => a.place.id === 8).place.notes, /09:45/);
 assert.ok(!data.assignments['1'].some(a => /F4|Station|Darling Harbour/.test(a.place.name)));
 assert.equal(data.assignments['1'].at(-1).place.end_time, '17:00');
-assert.equal(data.assignments['2'].find(a => a.place.id === 7).place.place_time, '14:15');
-assert.equal(data.assignments['5'].find(a => a.place.id === 32).place.place_time, '19:50');
+assert.equal(data.assignments['2'].find(a => a.place.id === 7).place.place_time, '10:15');
+assert.equal(data.assignments['5'].find(a => a.place.id === 32).place.place_time, '16:30');
 assert.match(data.assignments['5'].find(a => a.place.id === 32).place.address, /^Milsons Point Wharf/);
-assert.equal(data.assignments['5'].at(-1).place.end_time, '20:45');
-assert.ok(!/Pitt Street|Westfield|19:42|市中心购物/.test(JSON.stringify(data)));
+assert.equal(data.assignments['5'].at(-1).place.end_time, '21:00');
+assert.ok(!/Manly|曼利|19:50|19:42|日落渡轮/.test(JSON.stringify(data)));
+assert.deepEqual(data.assignments['2'].map(a => a.place.id), [7,8,9,10,25,24,26]);
+assert.deepEqual(data.assignments['5'].map(a => a.place.id), [40,16,17,39,32,41,28]);
+assert.equal(data.places.find(p => p.id === 41).place_time, '18:30');
+assert.equal(data.places.find(p => p.id === 41).end_time, '19:30');
+assert.match(data.places.find(p => p.id === 41).address, /1 Harbour St/);
+assert.equal(data.places.find(p => p.id === 41).lat, -33.87442);
+assert.equal(data.places.find(p => p.id === 41).lng, 151.201719);
+assert.equal(data.places.find(p => p.id === 28).place_time, '20:00');
+assert.match(data.places.find(p => p.id === 26).notes, /自己做饭/);
+assert.match(data.places.find(p => p.id === 40).name, /悉尼大学/);
 assert.deepEqual(data.assignments['3'].map(a => [a.place.place_time, a.place.end_time]), [['10:30','11:00'],['11:10','12:00'],['13:00','13:30'],['13:40','15:30'],['15:50','16:30'],['17:30','18:30']]);
 assert.ok(data.assignments['4'].at(-1).place.name.startsWith('Coogee'));
 assert.ok(!/短线|提前结束|Barangaroo|天文台山|歌剧院外观/.test(JSON.stringify(data)));
@@ -40,7 +50,7 @@ for (const stops of Object.values(data.assignments)) for (const a of stops) {
 }
 
 assert.ok(!data.cartoApiKey);
-assert.equal(data.places.filter(p => p.image_url).length, 36);
+assert.equal(data.places.filter(p => p.image_url).length, 35);
 assert.equal(data.permissions.share_budget, false);
 assert.equal(data.baseCurrency, 'AUD');
 assert.ok(!JSON.stringify(data).includes('39 Thomas'));
@@ -91,12 +101,13 @@ try {
       await page.locator('.leaflet-popup-close-button').click();
     }
   }
-  assert.equal(seenPhotos.size, 36);
+  assert.equal(seenPhotos.size, 35);
   assert.equal(await page.title(), data.trip.title);
   await page.locator('button[aria-pressed]').nth(2).click();
-  await page.getByRole('link', { name: '官方行程查询', exact: true }).waitFor();
+  await page.getByRole('link', { name: 'QVB营业时间', exact: true }).waitFor();
   await page.waitForLoadState('networkidle');
-  assert.match(await page.locator('body').innerText(), /Manly/);
+  assert.match(await page.locator('body').innerText(), /建筑与购物/);
+  assert.ok(!/Manly|曼利/.test(await page.locator('body').innerText()));
   assert.ok(await page.locator('.leaflet-overlay-pane path').count(), 'day route line');
   assert.ok(await page.locator('.maplibregl-canvas').count(), 'interactive vector basemap');
   assert.ok(mapResponses.some(u => /\/(?:planet|[0-9]+\/)/.test(u)), 'map tile response');
@@ -127,8 +138,11 @@ try {
   await page.reload({ waitUntil: 'networkidle' });
   await page.locator('button[aria-pressed]').nth(5).click();
   await page.waitForLoadState('networkidle');
-  assert.match(await page.locator('body').innerText(), /19:50/);
+  assert.match(await page.locator('body').innerText(), /18:30/);
   assert.match(await page.locator('body').innerText(), /Pyrmont Bay/);
+  assert.match(await page.locator('body').innerText(), /悉尼大学/);
+  assert.match(await page.locator('body').innerText(), /麦当劳晚餐/);
+  assert.match(await page.locator('body').innerText(), /20:00/);
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'mobile width');
   assert.ok(await page.locator('.shared-day-title').evaluateAll(els => els.every(el => el.scrollWidth <= el.clientWidth + 1)), 'mobile day titles readable');
   for (const img of await page.locator('.shared-place-photo').all()) {
@@ -141,7 +155,7 @@ try {
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'mobile bookings width');
   await page.screenshot({ path: '/tmp/sydney-guide-bookings-mobile.png', fullPage: true });
   assert.deepEqual(errors, []); assert.deepEqual(badLocal, []); assert.deepEqual(backend, []);
-  console.log('PASS: 6 days, 3 confirmed bookings + 2 unbooked activities, 10 packing items, 36 inline photos, official source links, airport markers, map tiles/routes, mobile width, no backend requests or browser errors.');
+  console.log('PASS: 6 days, 3 confirmed bookings + 2 unbooked activities, 10 packing items, 35 inline photos, official source links, airport markers, map tiles/routes, mobile width, no backend requests or browser errors.');
 } catch (e) {
   console.error({ errors, badLocal, backend, mapResponses: mapResponses.slice(0, 5) });
   if (page) { await page.screenshot({ path: '/tmp/sydney-guide-failure.png', fullPage: true }); console.error((await page.locator('body').innerText()).slice(0, 800)); }

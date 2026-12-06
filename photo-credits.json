@@ -87,39 +87,6 @@
     "height": 1381,
     "file": "./uploads/places/chair-v2.jpg"
   },
-  "ferry": {
-    "title": "File:Clontarf is one of three Emerald Class Gen 2 ferries built for the F1 Manly service in 2021.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Clontarf_is_one_of_three_Emerald_Class_Gen_2_ferries_built_for_the_F1_Manly_service_in_2021.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Clontarf_is_one_of_three_Emerald_Class_Gen_2_ferries_built_for_the_F1_Manly_service_in_2021.jpg/1280px-Clontarf_is_one_of_three_Emerald_Class_Gen_2_ferries_built_for_the_F1_Manly_service_in_2021.jpg",
-    "author": "Kayden Rayward",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 4896,
-    "height": 3672,
-    "file": "./uploads/places/ferry.jpg"
-  },
-  "corso": {
-    "title": "File:The Corso Manly 2011.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Corso_Manly_2011.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Corso_Manly_2011.jpg/1280px-The_Corso_Manly_2011.jpg",
-    "author": "Terrazzo",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "width": 3648,
-    "height": 2736,
-    "file": "./uploads/places/corso.jpg"
-  },
-  "manly": {
-    "title": "File:2020-10-24 Manly Beach 3.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2020-10-24_Manly_Beach_3.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/2020-10-24_Manly_Beach_3.jpg/1280px-2020-10-24_Manly_Beach_3.jpg",
-    "author": "Maksym Kozlenko",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 3968,
-    "height": 2976,
-    "file": "./uploads/places/manly.jpg"
-  },
   "milsons": {
     "title": "File:Sydney Harbour Bridge and Opera House - Milsons Point - panoramio.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_and_Opera_House_-_Milsons_Point_-_panoramio.jpg",
@@ -401,5 +368,25 @@
     "width": 4640,
     "height": 2377,
     "file": "./uploads/places/f4-20261104.jpg"
+  },
+  "university": {
+    "title": "File:Main Quadrangle, University of Sydney.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Main_Quadrangle,_University_of_Sydney.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Main_Quadrangle%2C_University_of_Sydney.jpg/1280px-Main_Quadrangle%2C_University_of_Sydney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Jason Tong",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "width": 1280,
+    "height": 854,
+    "file": "./uploads/places/university.jpg"
+  },
+  "mcdonalds": {
+    "title": "McDonalds Darling Quarter",
+    "source": "https://www.darlingharbour.com/eat-drink/mcdonalds-darling-quarter",
+    "url": "https://www.darlingharbour.com/getmedia/5ece8780-9d25-44b2-a759-362a15f86c74/mcdonalds-1_1.jpg?width=1280",
+    "author": "Darling Harbour / 原权利人",
+    "license": "官方餐厅页面配图，版权归原权利人所有",
+    "license_url": "",
+    "file": "./uploads/places/mcdonalds.jpg"
   }
 }
