@@ -87,28 +87,6 @@
     "height": 1381,
     "file": "./uploads/places/chair-v2.jpg"
   },
-  "milsons": {
-    "title": "File:Sydney Harbour Bridge and Opera House - Milsons Point - panoramio.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_and_Opera_House_-_Milsons_Point_-_panoramio.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sydney_Harbour_Bridge_and_Opera_House_-_Milsons_Point_-_panoramio.jpg/1280px-Sydney_Harbour_Bridge_and_Opera_House_-_Milsons_Point_-_panoramio.jpg",
-    "author": "Alex Monckton",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "width": 1600,
-    "height": 900,
-    "file": "./uploads/places/milsons-v2.jpg"
-  },
-  "luna": {
-    "title": "File:Luna Park Ferris Wheel - -1968 (404495476).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Luna_Park_Ferris_Wheel_-_-1968_(404495476).jpg",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Luna_Park_Ferris_Wheel_-_-1968_%28404495476%29.jpg",
-    "author": "Tim J Keegan from Lake Macquarie, Australia",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "width": 1221,
-    "height": 1093,
-    "file": "./uploads/places/luna-v2.jpg"
-  },
   "bondi": {
     "title": "File:Sydney (AU), Bondi Beach -- 2019 -- 2349.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Bondi_Beach_--_2019_--_2349.jpg",
@@ -207,17 +185,6 @@
     "width": 4635,
     "height": 6953,
     "file": "./uploads/places/qvb.jpg"
-  },
-  "darling": {
-    "title": "File:Sydney (AU), Darling Harbour -- 2019 -- 3193-5.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Darling_Harbour_--_2019_--_3193-5.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Sydney_%28AU%29%2C_Darling_Harbour_--_2019_--_3193-5.jpg/1280px-Sydney_%28AU%29%2C_Darling_Harbour_--_2019_--_3193-5.jpg",
-    "author": "Dietmar Rabich",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 6700,
-    "height": 4467,
-    "file": "./uploads/places/darling.jpg"
   },
   "syd-t2": {
     "title": "File:Virgin Australia aircraft at Sydney Airport Virgin Australia Terminal 2.jpg",
@@ -336,17 +303,6 @@
     "height": 2736,
     "file": "./uploads/places/valley-20261104.jpg"
   },
-  "kirribilli": {
-    "title": "File:Sydney Opera House from the Kirribilli Lookout, Kirribilli, NSW, 2022 05.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_from_the_Kirribilli_Lookout,_Kirribilli,_NSW,_2022_05.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Sydney_Opera_House_from_the_Kirribilli_Lookout%2C_Kirribilli%2C_NSW%2C_2022_05.jpg/1280px-Sydney_Opera_House_from_the_Kirribilli_Lookout%2C_Kirribilli%2C_NSW%2C_2022_05.jpg",
-    "author": "Kgbo",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 3767,
-    "height": 2825,
-    "file": "./uploads/places/kirribilli-20261104.jpg"
-  },
   "quay-station": {
     "title": "File:Circular Quay railway station, Sydney, 2023, 02.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Circular_Quay_railway_station,_Sydney,_2023,_02.jpg",
@@ -380,13 +336,81 @@
     "height": 854,
     "file": "./uploads/places/university.jpg"
   },
-  "mcdonalds": {
-    "title": "McDonalds Darling Quarter",
-    "source": "https://www.darlingharbour.com/eat-drink/mcdonalds-darling-quarter",
-    "url": "https://www.darlingharbour.com/getmedia/5ece8780-9d25-44b2-a759-362a15f86c74/mcdonalds-1_1.jpg?width=1280",
-    "author": "Darling Harbour / 原权利人",
-    "license": "官方餐厅页面配图，版权归原权利人所有",
-    "license_url": "",
-    "file": "./uploads/places/mcdonalds.jpg"
+  "watsons": {
+    "title": "File:Sydney (AU), Watsons Bay -- 2019 -- 2295.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_(AU),_Watsons_Bay_--_2019_--_2295.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sydney_%28AU%29%2C_Watsons_Bay_--_2019_--_2295.jpg/960px-Sydney_%28AU%29%2C_Watsons_Bay_--_2019_--_2295.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 800,
+    "height": 450,
+    "file": "./uploads/places/watsons-20261208.jpg"
+  },
+  "gordons": {
+    "title": "File:(1)Gordons Bay Coogee-1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:(1)Gordons_Bay_Coogee-1.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%281%29Gordons_Bay_Coogee-1.jpg/960px-%281%29Gordons_Bay_Coogee-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Sardaka",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 800,
+    "height": 535,
+    "file": "./uploads/places/gordons-20261208.jpg"
+  },
+  "observatory": {
+    "title": "File:Observatory Hill Sydney.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Observatory_Hill_Sydney.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Observatory_Hill_Sydney.jpg/960px-Observatory_Hill_Sydney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "MDRX",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 800,
+    "height": 600,
+    "file": "./uploads/places/observatory-20261208.jpg"
+  },
+  "millers": {
+    "title": "File:Sydney Millers Point Argyle Place 10 seen from Windmill Street.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Millers_Point_Argyle_Place_10_seen_from_Windmill_Street.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sydney_Millers_Point_Argyle_Place_10_seen_from_Windmill_Street.jpg/960px-Sydney_Millers_Point_Argyle_Place_10_seen_from_Windmill_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 800,
+    "height": 1200,
+    "file": "./uploads/places/millers-20261208.jpg"
+  },
+  "walsh": {
+    "title": "File:Sydney Millers Point Walsh Bay Wharves Precinct The eastern pier.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Millers_Point_Walsh_Bay_Wharves_Precinct_The_eastern_pier.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sydney_Millers_Point_Walsh_Bay_Wharves_Precinct_The_eastern_pier.jpg/960px-Sydney_Millers_Point_Walsh_Bay_Wharves_Precinct_The_eastern_pier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Ymblanter",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 800,
+    "height": 522,
+    "file": "./uploads/places/walsh-20261208.jpg"
+  },
+  "barangaroo": {
+    "title": "File:Barangaroo Reserve view 201708.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Barangaroo_Reserve_view_201708.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Barangaroo_Reserve_view_201708.jpg/960px-Barangaroo_Reserve_view_201708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Wpcpey",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 800,
+    "height": 533,
+    "file": "./uploads/places/barangaroo-20261208.jpg"
+  },
+  "opera-night": {
+    "title": "File:Sydney Opera House - Dec 2008.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/960px-Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "width": 800,
+    "height": 442,
+    "file": "./uploads/places/opera-night-20261208.jpg"
   }
 }
