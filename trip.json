@@ -963,7 +963,7 @@
         "place": {
           "id": 21,
           "trip_id": 3,
-          "name": "Bronte Beach · 午餐与休息",
+          "name": "Bronte Beach · 海边小憩",
           "description": null,
           "lat": -33.9033,
           "lng": 151.2685,
@@ -2067,7 +2067,7 @@
     {
       "id": 21,
       "trip_id": 3,
-      "name": "Bronte Beach · 午餐与休息",
+      "name": "Bronte Beach · 海边小憩",
       "description": null,
       "lat": -33.9033,
       "lng": 151.2685,
