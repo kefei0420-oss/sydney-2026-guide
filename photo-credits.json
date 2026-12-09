@@ -314,17 +314,6 @@
     "height": 2082,
     "file": "./uploads/places/quay-station-20261104.jpg"
   },
-  "f4": {
-    "title": "File:Harbour bridge view from ferry.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Harbour_bridge_view_from_ferry.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Harbour_bridge_view_from_ferry.jpg/1280px-Harbour_bridge_view_from_ferry.jpg",
-    "author": "RohanDavid",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 4640,
-    "height": 2377,
-    "file": "./uploads/places/f4-20261104.jpg"
-  },
   "university": {
     "title": "File:Main Quadrangle, University of Sydney.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Main_Quadrangle,_University_of_Sydney.jpg",
@@ -369,48 +358,15 @@
     "height": 600,
     "file": "./uploads/places/observatory-20261208.jpg"
   },
-  "millers": {
-    "title": "File:Sydney Millers Point Argyle Place 10 seen from Windmill Street.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Millers_Point_Argyle_Place_10_seen_from_Windmill_Street.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sydney_Millers_Point_Argyle_Place_10_seen_from_Windmill_Street.jpg/960px-Sydney_Millers_Point_Argyle_Place_10_seen_from_Windmill_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "author": "Ymblanter",
+  "dfo": {
+    "title": "File:Exterior of DFO Homebush July 2022.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_DFO_Homebush_July_2022.jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Exterior_of_DFO_Homebush_July_2022.jpg/1280px-Exterior_of_DFO_Homebush_July_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "author": "Nick-D",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 800,
-    "height": 1200,
-    "file": "./uploads/places/millers-20261208.jpg"
-  },
-  "walsh": {
-    "title": "File:Sydney Millers Point Walsh Bay Wharves Precinct The eastern pier.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Millers_Point_Walsh_Bay_Wharves_Precinct_The_eastern_pier.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Sydney_Millers_Point_Walsh_Bay_Wharves_Precinct_The_eastern_pier.jpg/960px-Sydney_Millers_Point_Walsh_Bay_Wharves_Precinct_The_eastern_pier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "author": "Ymblanter",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 800,
-    "height": 522,
-    "file": "./uploads/places/walsh-20261208.jpg"
-  },
-  "barangaroo": {
-    "title": "File:Barangaroo Reserve view 201708.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Barangaroo_Reserve_view_201708.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Barangaroo_Reserve_view_201708.jpg/960px-Barangaroo_Reserve_view_201708.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "author": "Wpcpey",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "width": 800,
-    "height": 533,
-    "file": "./uploads/places/barangaroo-20261208.jpg"
-  },
-  "opera-night": {
-    "title": "File:Sydney Opera House - Dec 2008.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sydney_Opera_House_-_Dec_2008.jpg/960px-Sydney_Opera_House_-_Dec_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "author": "Diliff",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "width": 800,
-    "height": 442,
-    "file": "./uploads/places/opera-night-20261208.jpg"
+    "width": 1280,
+    "height": 960,
+    "file": "./uploads/places/dfo-20261209.jpg"
   }
 }
